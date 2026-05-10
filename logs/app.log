@@ -1,0 +1,299 @@
+2026-05-10 14:26:33,123 | INFO | user_id=system | action=load_data | result=unknown | Загрузка данных из C:\Users\aveo5\OneDrive\Рабочий стол\prac10\data\raw\Reviews.csv
+2026-05-10 14:26:41,952 | INFO | user_id=system | action=load_data | result=success | Загружено 568454 записей
+2026-05-10 14:27:54,144 | INFO | user_id=system | action=load_data | result=unknown | Загрузка данных из C:\Users\aveo5\OneDrive\Рабочий стол\prac10\data\raw\Reviews.csv
+2026-05-10 14:28:00,552 | INFO | user_id=system | action=load_data | result=success | Загружено 568454 записей
+2026-05-10 14:29:31,295 | INFO | user_id=system | action=load_data | result=unknown | Загрузка данных из C:\Users\aveo5\OneDrive\Рабочий стол\prac10\data\raw\Reviews.csv
+2026-05-10 14:29:39,567 | INFO | user_id=system | action=load_data | result=success | Загружено 568454 записей
+2026-05-10 14:29:39,630 | INFO | user_id=system | action=generate_pii | result=unknown | Генерация фейковых телефонов для демонстрации защиты данных...
+2026-05-10 14:29:39,639 | INFO | user_id=system | action=preprocess | result=success | Обработано 1854 записей
+2026-05-10 14:29:39,752 | INFO | user_id=system | action=save_db | result=success | Данные сохранены в C:\Users\aveo5\OneDrive\Рабочий стол\prac10\data\processed\reviews.db
+2026-05-10 15:35:40,339 | INFO | user_id=user_8a4c113a | action=new_session | result=success | Новый пользователь
+2026-05-10 15:35:40,431 | INFO | user_id=user_8a4c113a | action=load_data | result=success | Данные загружены
+2026-05-10 15:35:41,102 | INFO | user_id=system | action=prepare_data | result=success | Данные подготовлены: train=1483, test=371
+2026-05-10 15:35:41,171 | INFO | user_id=system | action=train_model | result=success | LogisticRegression: F1=0.921
+2026-05-10 15:35:42,476 | INFO | user_id=system | action=train_model | result=success | RandomForest: F1=0.916
+2026-05-10 15:35:44,868 | INFO | user_id=system | action=train_model | result=success | XGBoost: F1=0.914
+2026-05-10 15:35:50,210 | INFO | user_id=system | action=train_model | result=success | MLPClassifier: F1=0.923
+2026-05-10 15:36:29,144 | INFO | user_id=system | action=train_model | result=success | CatBoost: F1=0.922
+2026-05-10 15:36:29,144 | INFO | user_id=system | action=compare_models | result=unknown | Лучшая модель: MLPClassifier
+2026-05-10 15:36:29,148 | INFO | user_id=user_8a4c113a | action=train_models | result=success | Модели обучены
+2026-05-10 15:36:34,772 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1819, 1630)
+2026-05-10 15:36:34,870 | INFO | user_id=system | action=vectorize | result=unknown | Векторизация через SentenceTransformer...
+2026-05-10 15:36:50,947 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1819, 1630)
+2026-05-10 15:36:51,065 | INFO | user_id=system | action=vectorize | result=unknown | Векторизация через SentenceTransformer...
+2026-05-10 15:37:01,312 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1819, 1630)
+2026-05-10 15:37:01,613 | INFO | user_id=system | action=vectorize | result=unknown | Векторизация через SentenceTransformer...
+2026-05-10 15:37:28,525 | INFO | user_id=system | action=save_db | result=success | Данные сохранены в C:\Users\aveo5\OneDrive\Рабочий стол\prac10\data\processed\reviews.db
+2026-05-10 15:37:28,583 | INFO | user_id=user_8a4c113a | action=add_review | result=success | Новый отзыв добавлен
+2026-05-10 15:44:47,356 | INFO | user_id=user_178bc342 | action=new_session | result=success | Новый пользователь
+2026-05-10 15:45:50,252 | INFO | user_id=user_199d6494 | action=new_session | result=success | Новый пользователь
+2026-05-10 15:48:15,450 | INFO | user_id=system | action=load_data | result=unknown | Загрузка данных из C:\Users\aveo5\OneDrive\Рабочий стол\prac10\data\raw\Reviews.csv
+2026-05-10 15:48:23,518 | INFO | user_id=system | action=load_data | result=success | Загружено 568454 записей
+2026-05-10 15:48:23,613 | INFO | user_id=system | action=generate_pii | result=unknown | Генерация фейковых телефонов для демонстрации защиты данных...
+2026-05-10 15:48:23,626 | INFO | user_id=system | action=preprocess | result=success | Обработано 1854 записей
+2026-05-10 15:48:23,707 | INFO | user_id=system | action=save_db | result=success | Данные сохранены в C:\Users\aveo5\OneDrive\Рабочий стол\prac10\data\processed\reviews.db
+2026-05-10 15:49:06,714 | INFO | user_id=user_86672b18 | action=new_session | result=success | Новый пользователь
+2026-05-10 15:49:06,806 | INFO | user_id=user_86672b18 | action=load_data | result=success | Данные загружены
+2026-05-10 15:49:07,478 | INFO | user_id=system | action=prepare_data | result=success | Данные подготовлены: train=1483, test=371
+2026-05-10 15:49:07,528 | INFO | user_id=system | action=train_model | result=success | LogisticRegression: F1=0.921
+2026-05-10 15:49:08,976 | INFO | user_id=system | action=train_model | result=success | RandomForest: F1=0.916
+2026-05-10 15:49:11,139 | INFO | user_id=system | action=train_model | result=success | XGBoost: F1=0.914
+2026-05-10 15:49:16,618 | INFO | user_id=system | action=train_model | result=success | MLPClassifier: F1=0.923
+2026-05-10 15:49:57,620 | INFO | user_id=system | action=train_model | result=success | CatBoost: F1=0.922
+2026-05-10 15:49:57,620 | INFO | user_id=system | action=compare_models | result=unknown | Лучшая модель: MLPClassifier
+2026-05-10 15:49:57,624 | INFO | user_id=user_86672b18 | action=train_models | result=success | Модели обучены
+2026-05-10 15:50:02,497 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1819, 1630)
+2026-05-10 15:50:02,598 | INFO | user_id=system | action=vectorize | result=unknown | Векторизация через SentenceTransformer...
+2026-05-10 15:50:56,361 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1819, 1630)
+2026-05-10 15:50:56,476 | INFO | user_id=system | action=vectorize | result=unknown | Векторизация через SentenceTransformer...
+2026-05-10 15:51:10,604 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1819, 1630)
+2026-05-10 15:51:10,779 | INFO | user_id=system | action=vectorize | result=unknown | Векторизация через SentenceTransformer...
+2026-05-10 15:51:23,204 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1819, 1630)
+2026-05-10 15:51:23,516 | INFO | user_id=system | action=vectorize | result=unknown | Векторизация через SentenceTransformer...
+2026-05-10 15:51:33,661 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1819, 1630)
+2026-05-10 15:51:33,982 | INFO | user_id=system | action=vectorize | result=unknown | Векторизация через SentenceTransformer...
+2026-05-10 15:52:29,611 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1819, 1630)
+2026-05-10 15:52:30,141 | INFO | user_id=system | action=vectorize | result=unknown | Векторизация через SentenceTransformer...
+2026-05-10 15:52:47,112 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1819, 1630)
+2026-05-10 15:52:47,904 | INFO | user_id=system | action=vectorize | result=unknown | Векторизация через SentenceTransformer...
+2026-05-10 15:53:05,602 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1819, 1630)
+2026-05-10 15:53:06,303 | INFO | user_id=system | action=vectorize | result=unknown | Векторизация через SentenceTransformer...
+2026-05-10 16:04:57,034 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1819, 1630)
+2026-05-10 16:04:59,052 | INFO | user_id=system | action=save_db | result=success | Данные сохранены в C:\Users\aveo5\OneDrive\Рабочий стол\prac10\data\processed\reviews.db
+2026-05-10 16:04:59,181 | INFO | user_id=user_86672b18 | action=add_review | result=success | Новый отзыв добавлен
+2026-05-10 16:05:14,970 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1820, 1630)
+2026-05-10 16:06:36,442 | INFO | user_id=system | action=cluster | result=success | Кластеризация завершена: 5 кластеров
+2026-05-10 16:09:00,705 | INFO | user_id=system | action=cluster | result=success | Кластеризация завершена: 5 кластеров
+2026-05-10 16:09:19,295 | INFO | user_id=user_ea76ac5f | action=new_session | result=success | Новый пользователь
+2026-05-10 16:09:19,695 | INFO | user_id=user_ea76ac5f | action=load_data | result=success | Данные загружены
+2026-05-10 16:09:21,330 | INFO | user_id=system | action=prepare_data | result=success | Данные подготовлены: train=1484, test=371
+2026-05-10 16:09:21,524 | INFO | user_id=system | action=train_model | result=success | LogisticRegression: F1=0.921
+2026-05-10 16:09:25,653 | INFO | user_id=system | action=train_model | result=success | RandomForest: F1=0.919
+2026-05-10 16:09:35,972 | INFO | user_id=system | action=cluster | result=success | Кластеризация завершена: 5 кластеров
+2026-05-10 16:09:44,366 | INFO | user_id=system | action=cluster | result=success | Кластеризация завершена: 5 кластеров
+2026-05-10 16:09:49,793 | INFO | user_id=system | action=cluster | result=success | Кластеризация завершена: 5 кластеров
+2026-05-10 16:10:09,536 | INFO | user_id=system | action=cluster | result=success | Кластеризация завершена: 5 кластеров
+2026-05-10 16:10:11,987 | INFO | user_id=system | action=cluster | result=success | Кластеризация завершена: 5 кластеров
+2026-05-10 16:10:13,321 | INFO | user_id=system | action=train_model | result=success | XGBoost: F1=0.909
+2026-05-10 16:10:16,205 | INFO | user_id=system | action=cluster | result=success | Кластеризация завершена: 5 кластеров
+2026-05-10 16:10:24,138 | INFO | user_id=system | action=train_model | result=success | MLPClassifier: F1=0.924
+2026-05-10 16:11:32,008 | INFO | user_id=system | action=train_model | result=success | CatBoost: F1=0.922
+2026-05-10 16:11:32,008 | INFO | user_id=system | action=compare_models | result=unknown | Лучшая модель: MLPClassifier
+2026-05-10 16:11:32,012 | INFO | user_id=user_ea76ac5f | action=train_models | result=success | Модели обучены
+2026-05-10 16:11:38,774 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1820, 1630)
+2026-05-10 16:11:38,881 | INFO | user_id=system | action=vectorize | result=unknown | Векторизация через SentenceTransformer...
+2026-05-10 16:15:20,885 | INFO | user_id=system | action=cluster | result=success | Кластеризация завершена: 5 кластеров
+2026-05-10 16:15:20,886 | INFO | user_id=user_ea76ac5f | action=clustering | result=success | Кластеризация завершена
+2026-05-10 16:15:21,835 | INFO | user_id=user_ea76ac5f | action=page_view | result=success | Страница отображена
+2026-05-10 16:22:56,611 | INFO | user_id=system | action=save_db | result=success | Данные сохранены в C:\Users\aveo5\OneDrive\Рабочий стол\prac10\data\processed\reviews.db
+2026-05-10 16:22:56,611 | INFO | user_id=user_ea76ac5f | action=add_review | result=success | Новый отзыв добавлен
+2026-05-10 16:34:27,315 | INFO | user_id=user_b6f48404 | action=new_session | result=success | Новый пользователь
+2026-05-10 16:34:27,419 | INFO | user_id=user_b6f48404 | action=load_data | result=success | Данные загружены
+2026-05-10 16:34:28,028 | INFO | user_id=system | action=prepare_data | result=success | Данные подготовлены: train=1484, test=372
+2026-05-10 16:34:28,075 | INFO | user_id=system | action=train_model | result=success | LogisticRegression: F1=0.920
+2026-05-10 16:34:29,265 | INFO | user_id=system | action=train_model | result=success | RandomForest: F1=0.919
+2026-05-10 16:34:31,457 | INFO | user_id=system | action=train_model | result=success | XGBoost: F1=0.913
+2026-05-10 16:34:36,265 | INFO | user_id=system | action=train_model | result=success | MLPClassifier: F1=0.916
+2026-05-10 16:35:15,533 | INFO | user_id=system | action=train_model | result=success | CatBoost: F1=0.919
+2026-05-10 16:35:15,533 | INFO | user_id=system | action=compare_models | result=unknown | Лучшая модель: LogisticRegression
+2026-05-10 16:35:15,536 | INFO | user_id=user_b6f48404 | action=train_models | result=success | Модели обучены
+2026-05-10 16:35:20,280 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1821, 1630)
+2026-05-10 16:35:20,375 | INFO | user_id=system | action=vectorize | result=unknown | Векторизация через SentenceTransformer...
+2026-05-10 16:38:24,528 | INFO | user_id=system | action=cluster | result=success | Кластеризация завершена: 5 кластеров
+2026-05-10 16:38:24,529 | INFO | user_id=user_b6f48404 | action=clustering | result=success | Кластеризация завершена
+2026-05-10 16:38:25,293 | INFO | user_id=user_b6f48404 | action=page_view | result=success | Страница отображена
+2026-05-10 16:38:42,415 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1821, 1630)
+2026-05-10 16:38:42,745 | INFO | user_id=user_b6f48404 | action=page_view | result=success | Страница отображена
+2026-05-10 16:38:50,024 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1821, 1630)
+2026-05-10 16:38:50,327 | INFO | user_id=user_b6f48404 | action=page_view | result=success | Страница отображена
+2026-05-10 16:38:58,138 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1821, 1630)
+2026-05-10 16:38:58,429 | INFO | user_id=user_b6f48404 | action=page_view | result=success | Страница отображена
+2026-05-10 16:39:07,294 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1821, 1630)
+2026-05-10 16:39:07,647 | INFO | user_id=user_b6f48404 | action=page_view | result=success | Страница отображена
+2026-05-10 16:40:53,217 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1821, 1630)
+2026-05-10 16:40:53,631 | INFO | user_id=user_b6f48404 | action=page_view | result=success | Страница отображена
+2026-05-10 16:41:27,475 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1821, 1630)
+2026-05-10 16:41:27,924 | INFO | user_id=user_b6f48404 | action=page_view | result=success | Страница отображена
+2026-05-10 16:41:43,009 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1821, 1630)
+2026-05-10 16:41:43,316 | INFO | user_id=user_b6f48404 | action=page_view | result=success | Страница отображена
+2026-05-10 16:41:56,818 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1821, 1630)
+2026-05-10 16:41:57,238 | INFO | user_id=user_b6f48404 | action=page_view | result=success | Страница отображена
+2026-05-10 16:42:02,228 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1821, 1630)
+2026-05-10 16:42:02,573 | INFO | user_id=user_b6f48404 | action=page_view | result=success | Страница отображена
+2026-05-10 16:42:09,507 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1821, 1630)
+2026-05-10 16:42:09,811 | INFO | user_id=user_b6f48404 | action=page_view | result=success | Страница отображена
+2026-05-10 16:42:43,424 | INFO | user_id=system | action=save_db | result=success | Данные сохранены в C:\Users\aveo5\OneDrive\Рабочий стол\prac10\data\processed\reviews.db
+2026-05-10 16:42:43,425 | INFO | user_id=user_b6f48404 | action=add_review | result=success | Новый отзыв добавлен
+2026-05-10 16:42:47,266 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1822, 1630)
+2026-05-10 16:42:48,524 | INFO | user_id=user_b6f48404 | action=page_view | result=success | Страница отображена
+2026-05-10 16:43:10,978 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1822, 1630)
+2026-05-10 16:43:12,257 | INFO | user_id=user_b6f48404 | action=page_view | result=success | Страница отображена
+2026-05-10 16:43:46,329 | INFO | user_id=system | action=save_db | result=success | Данные сохранены в C:\Users\aveo5\OneDrive\Рабочий стол\prac10\data\processed\reviews.db
+2026-05-10 16:43:46,330 | INFO | user_id=user_b6f48404 | action=add_review | result=success | Новый отзыв добавлен
+2026-05-10 16:43:50,932 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1822, 1630)
+2026-05-10 16:43:52,512 | INFO | user_id=user_b6f48404 | action=page_view | result=success | Страница отображена
+2026-05-10 16:45:36,839 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1822, 1630)
+2026-05-10 16:45:38,069 | INFO | user_id=user_b6f48404 | action=page_view | result=success | Страница отображена
+2026-05-10 16:47:11,768 | INFO | user_id=system | action=save_db | result=success | Данные сохранены в C:\Users\aveo5\OneDrive\Рабочий стол\prac10\data\processed\reviews.db
+2026-05-10 16:47:11,769 | INFO | user_id=user_b6f48404 | action=add_review | result=success | Новый отзыв добавлен
+2026-05-10 16:47:16,056 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1822, 1630)
+2026-05-10 16:47:17,664 | INFO | user_id=user_b6f48404 | action=page_view | result=success | Страница отображена
+2026-05-10 16:47:22,178 | INFO | user_id=system | action=save_db | result=success | Данные сохранены в C:\Users\aveo5\OneDrive\Рабочий стол\prac10\data\processed\reviews.db
+2026-05-10 16:47:22,179 | INFO | user_id=user_b6f48404 | action=add_review | result=success | Новый отзыв добавлен
+2026-05-10 16:47:26,759 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1822, 1630)
+2026-05-10 16:47:28,285 | INFO | user_id=user_b6f48404 | action=page_view | result=success | Страница отображена
+2026-05-10 16:47:37,125 | INFO | user_id=system | action=save_db | result=success | Данные сохранены в C:\Users\aveo5\OneDrive\Рабочий стол\prac10\data\processed\reviews.db
+2026-05-10 16:47:37,128 | INFO | user_id=user_b6f48404 | action=add_review | result=success | Новый отзыв добавлен
+2026-05-10 16:47:41,564 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1822, 1630)
+2026-05-10 16:47:43,018 | INFO | user_id=user_b6f48404 | action=page_view | result=success | Страница отображена
+2026-05-10 16:47:52,435 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1822, 1630)
+2026-05-10 16:47:53,717 | INFO | user_id=user_b6f48404 | action=page_view | result=success | Страница отображена
+2026-05-10 16:48:05,165 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1822, 1630)
+2026-05-10 16:48:07,832 | INFO | user_id=user_b6f48404 | action=page_view | result=success | Страница отображена
+2026-05-10 16:48:52,567 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1822, 1630)
+2026-05-10 16:48:54,043 | INFO | user_id=user_b6f48404 | action=page_view | result=success | Страница отображена
+2026-05-10 16:49:22,421 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1822, 1630)
+2026-05-10 16:49:24,451 | INFO | user_id=user_b6f48404 | action=page_view | result=success | Страница отображена
+2026-05-10 16:49:50,111 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1822, 1630)
+2026-05-10 16:49:51,838 | INFO | user_id=user_b6f48404 | action=page_view | result=success | Страница отображена
+2026-05-10 16:49:58,407 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1822, 1630)
+2026-05-10 16:59:12,482 | INFO | user_id=user_b1aca1cc | action=new_session | result=success | Новый пользователь
+2026-05-10 16:59:12,571 | INFO | user_id=user_b1aca1cc | action=load_data | result=success | Данные загружены
+2026-05-10 16:59:13,086 | INFO | user_id=system | action=prepare_data | result=success | Данные подготовлены: train=1488, test=373
+2026-05-10 16:59:13,144 | INFO | user_id=system | action=train_model | result=success | LogisticRegression: F1=0.921
+2026-05-10 16:59:14,460 | INFO | user_id=system | action=train_model | result=success | RandomForest: F1=0.922
+2026-05-10 16:59:16,637 | INFO | user_id=system | action=train_model | result=success | XGBoost: F1=0.914
+2026-05-10 16:59:21,734 | INFO | user_id=system | action=train_model | result=success | MLPClassifier: F1=0.908
+2026-05-10 17:00:01,513 | INFO | user_id=system | action=train_model | result=success | CatBoost: F1=0.919
+2026-05-10 17:00:01,514 | INFO | user_id=system | action=compare_models | result=unknown | Лучшая модель: RandomForest
+2026-05-10 17:00:01,517 | INFO | user_id=user_b1aca1cc | action=train_models | result=success | Модели обучены
+2026-05-10 17:00:06,621 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1822, 1630)
+2026-05-10 17:00:06,747 | INFO | user_id=system | action=vectorize | result=unknown | Векторизация через SentenceTransformer...
+2026-05-10 17:00:26,188 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1822, 1630)
+2026-05-10 17:00:26,311 | INFO | user_id=system | action=vectorize | result=unknown | Векторизация через SentenceTransformer...
+2026-05-10 17:01:17,437 | INFO | user_id=system | action=save_db | result=success | Данные сохранены в C:\Users\aveo5\OneDrive\Рабочий стол\prac10\data\processed\reviews.db
+2026-05-10 17:01:17,443 | INFO | user_id=user_b1aca1cc | action=add_review | result=success | Новый отзыв добавлен
+2026-05-10 17:01:25,284 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1823, 1630)
+2026-05-10 17:01:27,923 | INFO | user_id=system | action=vectorize | result=unknown | Векторизация через SentenceTransformer...
+2026-05-10 17:08:17,562 | INFO | user_id=system | action=cluster | result=success | Кластеризация завершена: 5 кластеров
+2026-05-10 17:08:27,666 | INFO | user_id=system | action=cluster | result=success | Кластеризация завершена: 5 кластеров
+2026-05-10 17:09:05,387 | INFO | user_id=system | action=cluster | result=success | Кластеризация завершена: 5 кластеров
+2026-05-10 17:09:39,468 | INFO | user_id=user_9209c532 | action=new_session | result=success | Новый пользователь
+2026-05-10 17:09:39,468 | INFO | user_id=user_9209c532 | action=new_session | result=success | Новый пользователь
+2026-05-10 17:09:39,478 | INFO | user_id=user_6706603f | action=new_session | result=success | Новый пользователь
+2026-05-10 17:09:39,478 | INFO | user_id=user_6706603f | action=new_session | result=success | Новый пользователь
+2026-05-10 17:09:39,581 | INFO | user_id=user_9209c532 | action=load_data | result=success | Данные загружены
+2026-05-10 17:09:39,581 | INFO | user_id=user_9209c532 | action=load_data | result=success | Данные загружены
+2026-05-10 17:09:39,623 | INFO | user_id=user_6706603f | action=load_data | result=success | Данные загружены
+2026-05-10 17:09:39,623 | INFO | user_id=user_6706603f | action=load_data | result=success | Данные загружены
+2026-05-10 17:09:40,126 | INFO | user_id=system | action=prepare_data | result=success | Данные подготовлены: train=1489, test=373
+2026-05-10 17:09:40,126 | INFO | user_id=system | action=prepare_data | result=success | Данные подготовлены: train=1489, test=373
+2026-05-10 17:09:40,188 | INFO | user_id=system | action=train_model | result=success | LogisticRegression: F1=0.921
+2026-05-10 17:09:40,188 | INFO | user_id=system | action=train_model | result=success | LogisticRegression: F1=0.921
+2026-05-10 17:09:41,569 | INFO | user_id=system | action=train_model | result=success | RandomForest: F1=0.924
+2026-05-10 17:09:41,569 | INFO | user_id=system | action=train_model | result=success | RandomForest: F1=0.924
+2026-05-10 17:09:43,741 | INFO | user_id=system | action=train_model | result=success | XGBoost: F1=0.911
+2026-05-10 17:09:43,741 | INFO | user_id=system | action=train_model | result=success | XGBoost: F1=0.911
+2026-05-10 17:09:48,820 | INFO | user_id=system | action=train_model | result=success | MLPClassifier: F1=0.913
+2026-05-10 17:09:48,820 | INFO | user_id=system | action=train_model | result=success | MLPClassifier: F1=0.913
+2026-05-10 17:10:29,798 | INFO | user_id=system | action=train_model | result=success | CatBoost: F1=0.919
+2026-05-10 17:10:29,798 | INFO | user_id=system | action=train_model | result=success | CatBoost: F1=0.919
+2026-05-10 17:10:29,799 | INFO | user_id=system | action=compare_models | result=unknown | Лучшая модель: RandomForest
+2026-05-10 17:10:29,799 | INFO | user_id=system | action=compare_models | result=unknown | Лучшая модель: RandomForest
+2026-05-10 17:10:29,804 | INFO | user_id=user_6706603f | action=train_models | result=success | Модели обучены
+2026-05-10 17:10:29,804 | INFO | user_id=user_9209c532 | action=train_models | result=success | Модели обучены
+2026-05-10 17:10:29,804 | INFO | user_id=user_6706603f | action=train_models | result=success | Модели обучены
+2026-05-10 17:10:29,804 | INFO | user_id=user_9209c532 | action=train_models | result=success | Модели обучены
+2026-05-10 17:10:37,263 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1823, 1630)
+2026-05-10 17:10:37,263 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1823, 1630)
+2026-05-10 17:10:37,549 | INFO | user_id=system | action=vectorize | result=unknown | Векторизация через SentenceTransformer...
+2026-05-10 17:10:37,549 | INFO | user_id=system | action=vectorize | result=unknown | Векторизация через SentenceTransformer...
+2026-05-10 17:10:37,745 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1823, 1630)
+2026-05-10 17:10:37,745 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1823, 1630)
+2026-05-10 17:10:37,865 | INFO | user_id=system | action=vectorize | result=unknown | Векторизация через SentenceTransformer...
+2026-05-10 17:10:37,865 | INFO | user_id=system | action=vectorize | result=unknown | Векторизация через SentenceTransformer...
+2026-05-10 17:11:03,178 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1823, 1630)
+2026-05-10 17:11:03,364 | INFO | user_id=system | action=vectorize | result=unknown | Векторизация через SentenceTransformer...
+2026-05-10 17:11:18,702 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1823, 1630)
+2026-05-10 17:11:18,933 | INFO | user_id=system | action=vectorize | result=unknown | Векторизация через SentenceTransformer...
+2026-05-10 17:11:54,369 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1823, 1630)
+2026-05-10 17:11:54,818 | INFO | user_id=system | action=vectorize | result=unknown | Векторизация через SentenceTransformer...
+2026-05-10 17:12:08,417 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1823, 1630)
+2026-05-10 17:12:08,866 | INFO | user_id=system | action=vectorize | result=unknown | Векторизация через SentenceTransformer...
+2026-05-10 17:12:29,292 | INFO | user_id=system | action=save_db | result=success | Данные сохранены в C:\Users\aveo5\OneDrive\Рабочий стол\prac10\data\processed\reviews.db
+2026-05-10 17:12:29,392 | INFO | user_id=user_6706603f | action=add_review | result=success | Новый отзыв добавлен
+2026-05-10 17:12:46,344 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1824, 1630)
+2026-05-10 17:12:51,740 | INFO | user_id=system | action=vectorize | result=unknown | Векторизация через SentenceTransformer...
+2026-05-10 22:43:55,879 | INFO | user_id=user_757b15c8 | action=new_session | result=success | Новый пользователь
+2026-05-10 22:43:55,879 | INFO | user_id=user_757b15c8 | action=new_session | result=success | Новый пользователь
+2026-05-10 22:43:55,901 | INFO | user_id=user_266bd75e | action=new_session | result=success | Новый пользователь
+2026-05-10 22:43:55,901 | INFO | user_id=user_266bd75e | action=new_session | result=success | Новый пользователь
+2026-05-10 22:43:56,250 | INFO | user_id=user_266bd75e | action=load_data | result=success | Данные загружены
+2026-05-10 22:43:56,254 | INFO | user_id=user_757b15c8 | action=load_data | result=success | Данные загружены
+2026-05-10 22:43:56,250 | INFO | user_id=user_266bd75e | action=load_data | result=success | Данные загружены
+2026-05-10 22:43:56,254 | INFO | user_id=user_757b15c8 | action=load_data | result=success | Данные загружены
+2026-05-10 22:43:57,516 | INFO | user_id=system | action=prepare_data | result=success | Данные подготовлены: train=1490, test=373
+2026-05-10 22:43:57,516 | INFO | user_id=system | action=prepare_data | result=success | Данные подготовлены: train=1490, test=373
+2026-05-10 22:43:57,582 | INFO | user_id=system | action=train_model | result=success | LogisticRegression: F1=0.921
+2026-05-10 22:43:57,582 | INFO | user_id=system | action=train_model | result=success | LogisticRegression: F1=0.921
+2026-05-10 22:43:59,755 | INFO | user_id=system | action=train_model | result=success | RandomForest: F1=0.914
+2026-05-10 22:43:59,755 | INFO | user_id=system | action=train_model | result=success | RandomForest: F1=0.914
+2026-05-10 22:44:02,981 | INFO | user_id=system | action=train_model | result=success | XGBoost: F1=0.917
+2026-05-10 22:44:02,981 | INFO | user_id=system | action=train_model | result=success | XGBoost: F1=0.917
+2026-05-10 22:44:10,784 | INFO | user_id=system | action=train_model | result=success | MLPClassifier: F1=0.903
+2026-05-10 22:44:10,784 | INFO | user_id=system | action=train_model | result=success | MLPClassifier: F1=0.903
+2026-05-10 22:45:05,212 | INFO | user_id=system | action=train_model | result=success | CatBoost: F1=0.919
+2026-05-10 22:45:05,212 | INFO | user_id=system | action=train_model | result=success | CatBoost: F1=0.919
+2026-05-10 22:45:05,213 | INFO | user_id=system | action=compare_models | result=unknown | Лучшая модель: LogisticRegression
+2026-05-10 22:45:05,213 | INFO | user_id=system | action=compare_models | result=unknown | Лучшая модель: LogisticRegression
+2026-05-10 22:45:05,218 | INFO | user_id=user_266bd75e | action=train_models | result=success | Модели обучены
+2026-05-10 22:45:05,218 | INFO | user_id=user_266bd75e | action=train_models | result=success | Модели обучены
+2026-05-10 22:45:10,656 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1824, 1630)
+2026-05-10 22:45:10,656 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1824, 1630)
+2026-05-10 22:45:10,782 | INFO | user_id=system | action=vectorize | result=unknown | Векторизация через SentenceTransformer...
+2026-05-10 22:45:10,782 | INFO | user_id=system | action=vectorize | result=unknown | Векторизация через SentenceTransformer...
+2026-05-10 22:46:31,787 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1824, 1630)
+2026-05-10 22:46:37,975 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1824, 1630)
+2026-05-10 22:46:38,105 | INFO | user_id=system | action=vectorize | result=unknown | Векторизация через SentenceTransformer...
+2026-05-10 22:47:02,887 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1824, 1630)
+2026-05-10 22:47:03,127 | INFO | user_id=system | action=vectorize | result=unknown | Векторизация через SentenceTransformer...
+2026-05-10 22:48:45,379 | INFO | user_id=system | action=save_db | result=success | Данные сохранены в C:\Users\aveo5\OneDrive\Рабочий стол\prac10\data\processed\reviews.db
+2026-05-10 22:48:45,477 | INFO | user_id=user_266bd75e | action=add_review | result=success | Новый отзыв добавлен
+2026-05-10 22:48:59,219 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1825, 1630)
+2026-05-10 22:49:05,127 | INFO | user_id=system | action=vectorize | result=unknown | Векторизация через SentenceTransformer...
+2026-05-10 22:57:48,588 | INFO | user_id=system | action=cluster | result=success | Кластеризация завершена: 5 кластеров
+2026-05-10 22:58:55,382 | INFO | user_id=system | action=cluster | result=success | Кластеризация завершена: 5 кластеров
+2026-05-10 22:59:12,908 | INFO | user_id=system | action=cluster | result=success | Кластеризация завершена: 5 кластеров
+2026-05-10 22:59:49,131 | INFO | user_id=system | action=cluster | result=success | Кластеризация завершена: 5 кластеров
+2026-05-10 22:59:49,133 | INFO | user_id=user_266bd75e | action=clustering | result=success | Кластеризация завершена
+2026-05-10 22:59:50,172 | INFO | user_id=user_266bd75e | action=page_view | result=success | Страница отображена
+2026-05-10 23:05:21,931 | INFO | user_id=user_5358479e | action=new_session | result=success | Новый пользователь
+2026-05-10 23:05:22,011 | INFO | user_id=user_5358479e | action=load_data | result=success | Данные загружены
+2026-05-10 23:05:22,868 | INFO | user_id=system | action=prepare_data | result=success | Данные подготовлены: train=1491, test=373
+2026-05-10 23:05:22,925 | INFO | user_id=system | action=train_model | result=success | LogisticRegression: F1=0.921
+2026-05-10 23:05:25,032 | INFO | user_id=system | action=train_model | result=success | RandomForest: F1=0.921
+2026-05-10 23:05:27,871 | INFO | user_id=system | action=train_model | result=success | XGBoost: F1=0.918
+2026-05-10 23:05:34,871 | INFO | user_id=system | action=train_model | result=success | MLPClassifier: F1=0.911
+2026-05-10 23:06:31,758 | INFO | user_id=system | action=train_model | result=success | CatBoost: F1=0.921
+2026-05-10 23:06:31,758 | INFO | user_id=system | action=compare_models | result=unknown | Лучшая модель: RandomForest
+2026-05-10 23:06:31,761 | INFO | user_id=user_5358479e | action=train_models | result=success | Модели обучены
+2026-05-10 23:06:36,609 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1825, 1630)
+2026-05-10 23:06:36,731 | INFO | user_id=system | action=vectorize | result=unknown | Векторизация через SentenceTransformer...
+2026-05-10 23:06:57,715 | INFO | user_id=user_c0a28cc0 | action=new_session | result=success | Новый пользователь
+2026-05-10 23:06:57,801 | INFO | user_id=user_c0a28cc0 | action=load_data | result=success | Данные загружены
+2026-05-10 23:06:57,838 | INFO | user_id=user_c0a28cc0 | action=train_models | result=success | Модели обучены
+2026-05-10 23:07:05,304 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1825, 1630)
+2026-05-10 23:07:05,446 | INFO | user_id=system | action=vectorize | result=unknown | Векторизация через SentenceTransformer...
+2026-05-10 23:13:05,645 | INFO | user_id=user_5cbdba4f | action=new_session | result=success | Новый пользователь
+2026-05-10 23:13:05,730 | INFO | user_id=user_5cbdba4f | action=load_data | result=success | Данные загружены
+2026-05-10 23:13:06,850 | INFO | user_id=system | action=prepare_data | result=success | Данные подготовлены: train=1491, test=373
+2026-05-10 23:13:06,915 | INFO | user_id=system | action=train_model | result=success | LogisticRegression: F1=0.921
+2026-05-10 23:13:08,789 | INFO | user_id=system | action=train_model | result=success | RandomForest: F1=0.921
+2026-05-10 23:13:11,264 | INFO | user_id=system | action=train_model | result=success | XGBoost: F1=0.918
+2026-05-10 23:13:18,239 | INFO | user_id=system | action=train_model | result=success | MLPClassifier: F1=0.911
+2026-05-10 23:14:08,497 | INFO | user_id=system | action=train_model | result=success | CatBoost: F1=0.921
+2026-05-10 23:14:08,497 | INFO | user_id=system | action=compare_models | result=unknown | Лучшая модель: RandomForest
+2026-05-10 23:14:08,502 | INFO | user_id=user_5cbdba4f | action=train_models | result=success | Модели обучены
+2026-05-10 23:14:15,106 | INFO | user_id=system | action=build_cf | result=success | Матрица построена: (1825, 1630)
+2026-05-10 23:14:15,219 | INFO | user_id=system | action=vectorize | result=unknown | Векторизация через SentenceTransformer...
+2026-05-10 23:18:44,036 | INFO | user_id=system | action=cluster | result=success | Кластеризация завершена: 5 кластеров
